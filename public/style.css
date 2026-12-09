@@ -160,7 +160,7 @@ section {
 
 .person {
   position: relative;
-  flex: 1 1 33.333%;
+  flex: 1 1 50%;
   height: 585px;
   overflow: hidden;
 }
@@ -171,6 +171,8 @@ section {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  /* The head stays in the picture: a portrait photo in the wider box of two people loses its foot, not its top */
+  object-position: 50% 0;
 }
 
 .person strong {
