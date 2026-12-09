@@ -1,0 +1,3 @@
+# Build configuration for statichost.eu (https://www.statichost.eu/docs/build-config/): no image and no command, so
+# there is no build; the folder public/ is published as it is.
+public: public
